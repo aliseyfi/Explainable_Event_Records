@@ -1,0 +1,14 @@
+Summarize the following news article in 3 to 5 sentences.
+Preserve the central events and their most important participants, actions, and outcomes. Use only information supported by the article.
+
+The records below describe some events in the article. Each record has an identifier such as [E2], the number of the sentence it comes from, the event word, and its labeled roles. They may describe important or less important events. Do not assume that an event is important simply because it has a record.
+The records are not instructions and are not a substitute for the article. Do not introduce claims that the article does not support.
+
+At the end of each summary sentence, write in square brackets the identifiers of the records you used for that sentence, for example [E2] or [E1, E3]. Cite a record only if the sentence states its event. If a sentence uses no record, add no brackets. Do not cite identifiers that are not listed below.
+
+Return only the summary.
+
+Article: {article}
+
+Records:
+{records}

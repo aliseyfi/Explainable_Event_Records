@@ -1,0 +1,12 @@
+# Core: records, requests, tracer, checker sheets, tables
+numpy
+scipy
+spacy            # then: python -m spacy download en_core_web_sm
+# Claude calls (judge and yes-or-no checks)
+anthropic
+# Llama steps (GPU machine only)
+# transformers
+# peft
+# trl>=0.19
+# datasets
+# vllm

@@ -1,0 +1,13 @@
+REPLACE WITH THE CHAPTER 3 JUDGE PROMPT (Appendix A.6), keeping {article}, {summary_a} and {summary_b}.
+The last line of the judge's answer must read "Overall: A", "Overall: B" or "Overall: Tie" (or change JUDGE_PATTERN in judge.py).
+
+Article:
+{article}
+
+Summary A:
+{summary_a}
+
+Summary B:
+{summary_b}
+
+Which summary is better overall? End with one line: Overall: A, Overall: B or Overall: Tie.

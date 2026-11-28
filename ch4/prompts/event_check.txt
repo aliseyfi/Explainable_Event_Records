@@ -1,0 +1,7 @@
+Does this summary state the following event? Answer yes or no.
+
+Summary:
+{summary}
+
+Event:
+{event}

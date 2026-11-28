@@ -1,0 +1,12 @@
+REPLACE WITH THE CHAPTER 3 EVT-TEXT INSTRUCTION (Appendix A.4), keeping the {article} and {block} placeholders.
+The draft below only makes the tests run.
+
+Summarize the news article below in a few sentences. Notes on the main events of the article follow it, one per line.
+
+Article:
+{article}
+
+Notes:
+{block}
+
+Summary:
